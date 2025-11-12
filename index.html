@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Notícias em Tempo Real</title>
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+  <header>
+    <h1>JOIN NEWS</h1>
+    <div class="header-date">
+      <span id="current-date" aria-live="polite"></span>
+    </div>
+    <nav>
+      <input type="text" id="searchInput" placeholder="Buscar notícias...">
+      <button id="searchBtn">Buscar</button>
+    </nav>
+
+    <!-- Menu toggle (mobile only) -->
+    <button id="topics-toggle" class="topics-toggle" aria-label="Abrir tópicos" aria-expanded="false">
+      ☰ Tópicos
+    </button>
+
+    <!-- Tópicos (drawer) -->
+    <div id="topics" class="topics-drawer" aria-hidden="true">
+      <button class="topic-btn" data-topic="tecnologia">Tecnologia</button>
+      <button class="topic-btn" data-topic="marketing">Marketing</button>
+      <button class="topic-btn" data-topic="COP30">COP30</button>
+      <button class="topic-btn" data-topic="Senac">Senac</button>
+      <button class="topic-btn" data-topic="javascript">javascript</button>
+      <button class="topic-btn" data-topic="brasilia">Brasília</button>
+    </div>
+  </header>
+
+  <main id="news-container">
+    <!-- Notícias aparecem aqui separadas por tópico -->
+  </main>
+
+  <footer>
+    <p>© 2025 JOIN NEWS • Atualizado automaticamente por API</p>
+    DESENVOLVEDOR WEB: ANDRÉ BASTO
+  </footer>
+
+  <script src="./script.js"></script>
+</body>
+</html>
